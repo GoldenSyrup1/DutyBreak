@@ -6,6 +6,8 @@ DutyBreak is an agentic trade compliance co-pilot that removes the biggest barri
 
 Built for the **Google Cloud Rapid Agent Hackathon 2026**.
 
+🔗 **[Live Demo](https://duty-break-1kubml2du-goldensyrup1s-projects.vercel.app/)**
+
 ---
 
 ## The Problem
